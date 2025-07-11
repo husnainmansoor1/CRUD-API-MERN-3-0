@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.get-Card {
+  display: flex;
+  flex-direction: column;
+  width: 570px;
+  height: 280px;
+  background: #ececec;
+  text-align: justify;
+  margin: 40px 10px 30px 10px;
+  padding: 10px;
+  border-radius: 7px;
+  box-shadow: 2px 2px 10px rgb(231, 230, 230);
+}
+/* .id {
+  /* font-size: 1.4rem; */
+/* margin: 10px 0 0 20px; */
+/* color: #323131; */
+/* } */
+
+.author {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 20px 0 0 20px;
+  color: #ac6508;
+}
+.title {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 10px 0 0 20px;
+  color: #ac6508;
+}
+
+.discription {
+  font-size: 16px;
+  margin: 10px 20px;
+  color: #ac6508;
+}
+
+.btn-edit {
+  padding: 10px 30px;
+  width: 100px;
+  background-color: rgb(8, 167, 58);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 350px;
+}
+.btn-Delete {
+  padding: 10px 30px;
+  width: 100px;
+  margin-left: 10px;
+  background-color: rgb(167, 8, 8);
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  border: none;
+}

@@ -1,0 +1,25 @@
+.notfound-container {
+  text-align: center;
+  padding: 40px;
+  font-family: "Arial", sans-serif;
+}
+
+.notfound-image {
+  max-width: 300px;
+  width: 100%;
+  margin-bottom: 20px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+.notFound {
+  font-size: 4rem;
+  color: #d03333;
+}
+
+p {
+  font-size: 1.5rem;
+  color: #d8d7d7;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
