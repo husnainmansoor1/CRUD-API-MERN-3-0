@@ -1,8 +1,9 @@
 const registerModel = require("../models/registerModel");
+
 const bcrypt = require("bcrypt");
 
-//Create
 
+//Create
 const createRegister = async ({ name, email, password }) => {
   try {
     const hashedPassword = await bcrypt.hash(password, 10);
